@@ -1,5 +1,5 @@
-# the-billionaire-wealth-investigation
 # 💰 The Billionaire Wealth Investigation
+![](Billionaire_wealth_investigation_image.png)
 ### SQL Data Analysis Project
 
 **Author:** Kgothatso Makgalemane 
